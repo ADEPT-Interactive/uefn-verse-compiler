@@ -121,7 +121,7 @@ The protocol uses raw local TCP with Content-Length-framed JSON. The client does
 
 ## Agent integration
 
-The self-contained agent instructions are in skills/compile-verse/SKILL.md. They describe when to use semantic `check` for fast feedback, when live `compile` is required, how to handle unavailable or ambiguous sessions, and why semantic analysis cannot be treated as equivalent.
+The standalone agent skill has been retired. Use the CLI and documentation directly: semantic `check` provides fast feedback, while live `compile` is required for an authoritative UEFN build result. Semantic analysis is not equivalent to compilation.
 
 For Windows interoperability evidence, `npm run accept:lsp -- --project "C:\Path\Project.uefnproject" --mode gate-a` runs the non-mutating Gate A corpus while UEFN and VS Code are absent. The disposable parity runner is deliberately separate and requires an explicitly acknowledged disposable project plus an independently identified active Workflow project:
 
